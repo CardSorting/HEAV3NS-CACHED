@@ -1,0 +1,14 @@
+HEAV3NS-CACHE
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2026 Flare community contributors
+Copyright (c) 2026 HEAV3NS-CACHE contributors
+
+This product includes software salvaged, distilled, and consolidated from
+NVIDIA Hyperflare / Flare (Apache-2.0):
+- GPU prefix cache lifecycle, GDSF eviction, and single-child compaction
+- Aliased page/snapshot reservation, work-budgeted checkpoint cut planning, and eviction notice tracking
+- Two-tier VMM KV page migration and CopyEngineGate PCIe isolation
+- Incremental 64-token BLAKE2b-128 prefix hashing with conditioning events and cache_salt
+- ZKV1/v1 (64-pivot low-rank f32 predictor + 4-lane bit-packing + Zstd) and GKV1/v2 (32-way rANS + CUDA kernels)
+- Tiered host memory, direct-I/O disk store (.ckpt v3/v4 + .catalog), and composite subset-of-disk orchestration
+- Formal TLA+ lifecycle specifications

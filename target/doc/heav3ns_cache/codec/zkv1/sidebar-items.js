@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAGIC","MATRIX_BYTES","MATRIX_ELEMS","PAGE_SCALE_TMP","VERSION"],"fn":["kv_predict_pack_f32_128","kv_predict_pack_f32_128_scalar","kv_unpack_restore_f32_128","kv_unpack_restore_f32_128_scalar"],"struct":["Zkv1Plan"]};

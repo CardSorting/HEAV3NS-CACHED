@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["INITIAL_MEMORY_RATE","INITIAL_PREFILL_RATE","INITIAL_REMOTE_RATE","INITIAL_STAGED_DISK_RATE","POOL_LEVELS"],"enum":["Level"],"struct":["CopierWaitTracker","Rate","RestoreProfitability","TierRanking"]};

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAX_PUBLISHED_ANCESTORS"],"enum":["StoreEvent","StoreOutcome","StoreReason"],"struct":["CompositeStore","DiskRecord","DiskStore","HostHit","InMemoryKvBackend","InboundTicket","MemoryRecord","MemoryStore","PackedWriteSpec","PublishedCheckpoint","RawWriteSpec","StoreStats","WindowCoalescer"],"trait":["HostStore","PageTransfer"]};

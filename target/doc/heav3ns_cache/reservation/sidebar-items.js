@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["RowPhase"],"fn":["fill_freeable_page_prefix","freeable_snapshot_pages_for","page_pressure_victim_priority","select_snapshots_with_limit"],"struct":["AliasedPagePool","CheckpointAccounting","CheckpointBudgeter","EvictionNoticeTracker","PlannedCut","PrefillBucket","RowSlotState","SnapshotQuote","SnapshotQuotePool"]};

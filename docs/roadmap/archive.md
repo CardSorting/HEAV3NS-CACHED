@@ -1,0 +1,14 @@
+<!-- [LAYER: UI] -->
+# Roadmap — Completed Archive
+
+Immutable historical log of completed and rolled milestones.
+
+## Rolled 2026-12-25
+
+- **[Pass 7] Self-Healing Crash Recovery, Atomic Slab Rollback & Diagnostics** — Self-healing `scan_directory` `.ckpt` quarantine + `.tmp` rollback, atomic `MemoryStore` slot rollback, `offered_keys` cleanup & post-eviction re-offload, failed inbound parent preservation, `CompositeStore::is_covered_endpoint`, and `inspect_session` / `plan_session_cuts` / `snapshot_quote_pool` / `select_demotable_checkpoints` / `commit_page_migration`.
+- **[Pass 6] Snapshot-First Aliased VRAM, TOCTOU-Free Replay & Drain Safety** — `allocate_snapshot_preserving_pages` + unaliased-first `allocate_writable_pages`, exact host hits + `require_uncached_tail_token` + `lookup_below` + `join_matching_inbound` + `RestoreProfitability`, atomic `admit_or_reuse_settled` (`O(1)` indexes), `compacted_ancestors_for`, bucketized $O(\sum L_h/64)$ `evict_branch`, `DrainGuard<T>`, `agree_sharded_records`, and `close_gracefully`.
+- **[Pass 5] Hierarchical Single-Flight, `H3CONT01` Vault & Multi-Hop LCA** — Two-stage `claim_post_wait_execution` / `claim_remaining_prefill` (`96 -> 32` pages, `0` dup trunk/suffix), durable IEEE CRC32 `H3CONT01` `ContinuationStore` persistence, multi-hop `find_common_ancestor` bottom-up pruning, `CompositeStore` self-parent pinning & post-order eviction cascade, `HostStore::on_compacted`, and malformed rANS32 defense.
+- **[Pass 4] Disk Codecs, `O(L/64)` Buckets & Zero-Spin Trunk Coalescing** — `DiskStore` codec + multi-rank replication + `.catalog`, `v4` byte-window coalescing, GPU row-compaction propagation, $O(L/64)$ GPU bucket lookup, shared-trunk coalescing (`160 -> 48` pages), zero-spin `Condvar` `wait_until_ready`, async-fence `pending_own_checkpoint`, OOM length guards, `Rate` NaN/Inf sanitization, and bounds-safe `InMemoryKvBackend`.
+- **[Pass 3] Transport Salvage & Thread-Safe RAII Session Bridge** — Salvaged `transfer.rs` (`SliceLayout`, `WindowCoverage`, `AsyncTransferPipeline`, `MultiRankBarrier`, `ExportChain`/`export_fits`) and introduced `SharedKvCacheEngine`, panic-safe RAII `SessionLease`, optimistic `compare_and_swap`, `reconcile_divergent_branches`, and `reap_expired_sessions`.
+- **[Pass 1–2] Core KV-Cache Distillation & Formal Spec Salvage** — Distilled 15 Rust modules, 2 native codecs (`ZKV1/v1`, `GKV1/v2`), 8 TLA+ formal specs (`specs/*.tla`), GPU prefix cache + GDSF + compaction, aliased reservation, VMM migration, `CopyEngineGate`, `WindowCoalescer`, `CompositeStore`, and `KvCacheEngine`.
+- **[Docs Sovereignty] Full GALXAI Documentation Architecture & Visual Plates** — Deployed `bin/docs-check.mjs` v3.0.0, `bin/docs-roll.mjs`, 9 ADRs, 6 Playbooks, 4 Post-Mortems, 4 verified 16:9 dark-mode Show-Don't-Tell Visual Plates, Knowledge Base, Engineering Wiki, API Reference, and crystallized Handoff Dockets.

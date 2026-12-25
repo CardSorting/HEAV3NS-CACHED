@@ -1,0 +1,59 @@
+# HEAV3NS-CACHE (`heav3ns-cache` v0.1.0)
+
+> Distilled, standalone, hardware-agnostic multi-tier KV-cache substrate in Rust (Edition 2024, MSRV 1.88, Apache-2.0; 21,947 LOC Rust + 3,152 LOC native codecs + 8 TLA+ specs) covering salted 64-token prefix caching, offload-aware GDSF eviction, snapshot-first aliased VRAM reservation, two-tier VMM migration, CopyEngineGate DMA fairness, lossless ZKV1/GKV1 codecs, strict Memory-subset-of-Disk CompositeStore, self-healing .ckpt recovery, and two-stage hierarchical single-flight multi-agent session orchestration with CRC32 H3CONT01 continuations and multi-hop LCA finality.
+
+## Core Entrypoints & Agent Shims
+- [README.md](README.md): Flagship project overview, 30-second quickstart, industry strategy, 6 visual plates, guardrail decoder, and verification commands
+- [AGENTS.md](AGENTS.md): Autonomous agent operating manual, 5-tier model, mandatory rules, and verification rubric
+- [SOUL.md](SOUL.md): Seven foundational engineering principles
+- [CLAUDE.md](CLAUDE.md): Claude Code operating entrypoint shim
+- [GEMINI.md](GEMINI.md): Gemini / Antigravity operating entrypoint shim
+- [.github/copilot-instructions.md](.github/copilot-instructions.md): GitHub Copilot architecture and verification rules
+- [VALIDATION_REPORT.md](VALIDATION_REPORT.md): Verified Rust dual-feature test matrix (65/65 default, 60/60 pure-Rust), TLA+ fuzzers, and docs audit evidence
+- [ROADMAP.md](ROADMAP.md): Autorolled Now/Next/Later/Discovery horizon roadmap
+- [CHANGELOG.md](CHANGELOG.md): Autorolled release & unreleased changelog
+
+## Documentation Portal & Guides
+- [docs/README.md](docs/README.md): Master Diataxis & Institutional Memory Portal
+- [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md): 5-minute build and SharedKvCacheEngine embedding tutorial
+- [docs/OPERATIONS.md](docs/OPERATIONS.md): Master production operations runbook
+- [docs/PRE_DEPLOYMENT_CHECKLIST.md](docs/PRE_DEPLOYMENT_CHECKLIST.md): Fail-closed pre-production readiness gate
+- [docs/DOCS_GUIDE.md](docs/DOCS_GUIDE.md): GALXAI documentation sovereignty standard and guardrail rules
+- [docs/PROJECT_MAP.md](docs/PROJECT_MAP.md): Complete repository directory and LOC inventory
+- [docs/CODE_TO_DOC_MAP.md](docs/CODE_TO_DOC_MAP.md): Source-to-documentation synchronization matrix
+- [docs/CONSTITUTION.md](docs/CONSTITUTION.md): Normative engineering constitution
+- [docs/CODEBASE_STANDARDS.md](docs/CODEBASE_STANDARDS.md): Rust, unsafe, concurrency, and testing standards
+- [docs/MAINTAINER.md](docs/MAINTAINER.md): Maintainer workflow, autorolling, and PR review checklist
+- [docs/GLOSSARY.md](docs/GLOSSARY.md): Canonical KV-cache and reconciliation terminology
+- [docs/SECURITY_BEST_PRACTICES.md](docs/SECURITY_BEST_PRACTICES.md): Multi-tenant cache_salt isolation, OOM guards, and DMA safety
+- [docs/RELEASING.md](docs/RELEASING.md): SemVer release and autoroll procedure
+- [docs/CI_INTEGRATION.md](docs/CI_INTEGRATION.md): Dual-feature Rust + GALXAI SARIF CI contract
+
+## Papers, Forensic Reports, Architecture, API & Visuals
+- [docs/papers/companion-brief.md](docs/papers/companion-brief.md): Executive & SRE overview with verified workspace footprint
+- [docs/papers/philosophy.md](docs/papers/philosophy.md): Distilled substrate sovereignty and invariant-first doctrine
+- [docs/papers/whitepaper.md](docs/papers/whitepaper.md): Formal 5-tier KV-cache technical whitepaper
+- [docs/papers/empirical-benchmarking.md](docs/papers/empirical-benchmarking.md): Dual-feature proofs, dedup ratios, and 8,000+ step TLA+ fuzzing evidence
+- [docs/reports/PASS-1-TO-7-FORENSIC-RECONCILIATION-REPORT.md](docs/reports/PASS-1-TO-7-FORENSIC-RECONCILIATION-REPORT.md): Source inventory, lock-order graph, and INV-01..INV-10 proof ledger
+- [docs/architecture/current.md](docs/architecture/current.md): Full 5-tier architecture, module DAG, and 6 hardware trait seams
+- [docs/api/public-api.md](docs/api/public-api.md): Complete crate root exports and SharedKvCacheEngine/SessionLease reference
+- [docs/api/errors.md](docs/api/errors.md): heav3ns_cache::Error variants and ChecksumDomain integrity domains
+- [docs/visuals/VISUAL_GUIDE.md](docs/visuals/VISUAL_GUIDE.md): Six verified 16:9 dark-mode Show-Don't-Tell architectural blueprint plates
+
+## Knowledge Base & Engineering Wiki
+- [docs/knowledgebase/knowledge-reconciliation-and-finality-architecture.md](docs/knowledgebase/knowledge-reconciliation-and-finality-architecture.md): Four-stage admission, hierarchical single-flight, multi-hop LCA pruning, H3CONT01 vault, and reconcile_and_settle finality
+- [docs/knowledgebase/symptom-diagnosis-matrix.md](docs/knowledgebase/symptom-diagnosis-matrix.md): Fast symptom-to-playbook lookup matrix
+- [docs/knowledgebase/faq-and-edge-cases.md](docs/knowledgebase/faq-and-edge-cases.md): Build profiles, cache_salt, DrainGuard leak-over-UAF, and decoder safety FAQ
+- [docs/wiki/mental-models.md](docs/wiki/mental-models.md): Seven core physical systems mental models
+- [docs/wiki/formal-tla-specifications-and-invariants.md](docs/wiki/formal-tla-specifications-and-invariants.md): Mapping of all 8 formal TLA+ specifications to runtime invariants
+- [docs/wiki/lossless-codecs-and-record-wire-format.md](docs/wiki/lossless-codecs-and-record-wire-format.md): ZKV1/v1, GKV1/v2, FLARECKP .ckpt v3/v4, FLRCAT01 .catalog, and H3CONT01 wire specs
+- [docs/wiki/metrics-and-memory-encyclopedia.md](docs/wiki/metrics-and-memory-encyclopedia.md): GDSF equations, hard constants, and verbatim telemetry struct schemas
+
+## ADRs, Playbooks, Post-Mortems & Handoffs
+- [docs/adr/README.md](docs/adr/README.md): Index of ADR-0001 through ADR-0009
+- [docs/playbooks/README.md](docs/playbooks/README.md): Index of incident recovery playbooks PB-001 through PB-006 (with Mermaid triage trees)
+- [docs/post-mortems/README.md](docs/post-mortems/README.md): Index of blameless post-mortems PM-001 through PM-004
+- [docs/handoffs/ENGINEERING_HANDOFF_DOCKET.md](docs/handoffs/ENGINEERING_HANDOFF_DOCKET.md): Authoritative Pass 1-7 engineering handoff docket
+- [docs/handoffs/STRATEGY_AND_ARCHITECTURE.md](docs/handoffs/STRATEGY_AND_ARCHITECTURE.md): Pass-by-pass ceiling analysis and structural resolutions
+- [docs/handoffs/AGENT_HANDOFF.md](docs/handoffs/AGENT_HANDOFF.md): Compact autonomous agent handoff packet
+- [docs/handoffs/STAKEHOLDER_HANDOFF.md](docs/handoffs/STAKEHOLDER_HANDOFF.md): Executive readiness scorecard

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["ANS_CHUNK","CRC_BLOCKS","GPU_CODEC_CUDA_SOURCE","HEADER_BYTES","LANE_STRIDE","MAGIC","MAX_LANE_U32S","MAX_PAGE_BATCH","RANS_SLOT_STRIDE","RAW_FLAG","VERSION"],"fn":["rans32_decode_chunk","rans32_encode_chunk"],"struct":["CopyOp","Gkv1Plan","ParsedHeader","TransformOp"]};

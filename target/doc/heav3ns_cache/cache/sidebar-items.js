@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["FALLBACK_NS_PER_TOKEN","REUSE_PRIORITY_MULTIPLIER"],"enum":["PublishResult","ReclaimStep"],"struct":["CacheStats","Checkpoint","CheckpointCost","CompletionUpdate","EvictionReport","EvictionTarget","Lookup","PrefixCheckpointCache","Publication","Reclaimable","ReclaimedResources","RetiredResources","StateSnapshot"]};

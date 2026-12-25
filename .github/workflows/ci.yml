@@ -1,0 +1,45 @@
+# [LAYER: INFRASTRUCTURE]
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rust-matrix:
+    name: Rust Dual-Feature Matrix
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - name: Clippy & tests (default codec feature)
+        run: |
+          cargo clippy --all-targets -- -D warnings
+          cargo test
+          cargo test --release
+      - name: Clippy & tests (pure-Rust --no-default-features)
+        run: |
+          cargo clippy --no-default-features --all-targets -- -D warnings
+          cargo test --no-default-features
+      - name: Rustdoc zero-warning audit
+        env:
+          RUSTDOCFLAGS: "-D warnings"
+        run: cargo doc --no-deps
+
+  docs-sovereignty:
+    name: GALXAI Documentation Sovereignty
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Verify autorolled ROADMAP & CHANGELOG parity
+        run: node bin/docs-roll.mjs --check --json
+      - name: Run fail-closed docs:check (strict README + SARIF)
+        run: |
+          node bin/docs-check.mjs . --strict-readme
+          node bin/docs-check.mjs . --sarif > docs-check.sarif

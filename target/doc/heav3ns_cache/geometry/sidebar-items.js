@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["fingerprint","padded_bytes","shard_fingerprint"],"struct":["CacheGeometry","CodecField","Layout","Plane","RankLayout"]};

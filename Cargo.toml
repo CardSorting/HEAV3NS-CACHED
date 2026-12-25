@@ -1,0 +1,28 @@
+# [LAYER: INFRASTRUCTURE]
+[package]
+name = "heav3ns-cache"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "Apache-2.0"
+description = "Generalized, hardware-agnostic tiered KV-cache management, reservation, migration, and lossless compression library"
+
+[lib]
+name = "heav3ns_cache"
+crate-type = ["rlib"]
+
+[features]
+default = ["codec"]
+# Enables CPU/GPU KV-cache lossless codecs (ZKV1 Zstd + C++17 64-pivot matrix predictor, GKV1 rANS32).
+codec = ["dep:rayon", "dep:zstd-safe"]
+
+[dependencies]
+blake2 = "0.10"
+crc32fast = "1.5"
+libc = "0.2"
+twox-hash = { version = "2.1", default-features = false, features = ["xxhash3_64", "std"] }
+rayon = { version = "1.12", optional = true }
+zstd-safe = { version = "7.3", default-features = false, features = ["std"], optional = true }
+
+[build-dependencies]
+cc = "1.6"

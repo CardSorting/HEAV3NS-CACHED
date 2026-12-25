@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["BATCH_BYTES","BATCH_ENTRIES","KV_MIGRATION_QUANTUM_BYTES"],"enum":["MigrationDirection"],"fn":["batch_end_with_limit","coalesce_descriptors","expand_kv_migration_quanta"],"struct":["ActiveMigration","CopyDescriptor","KvMigrationController","KvMigrationQuantum","SharedHostKvBacking"]};

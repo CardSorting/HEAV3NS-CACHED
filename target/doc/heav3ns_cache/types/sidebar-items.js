@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["BLOCK_BYTES","HASH_BLOCK_TOKENS","WINDOW_PAGES"],"enum":["ChecksumDomain","Error","KvCompression","PrefixCacheWritePolicy","RetentionRole","Tier"],"struct":["CheckpointId","Fence","PageId","PrefixKey","RetentionRank","SnapshotId","StateSlotId"],"trait":["History"],"type":["Result"]};
